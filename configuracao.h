@@ -1,0 +1,4 @@
+#define NOME_EQUIPAMENTO "Painel Eletrco"
+#define TENSAO_PADRAO 220.0
+#define CORRENTE_MAXIMA 10.0
+#define NUMERO_CIRCUITOS 4
